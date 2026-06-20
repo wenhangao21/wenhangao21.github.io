@@ -9,7 +9,7 @@ paperurl: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user
 codeurl: 'https://github.com/wenhangao21/Active-Learning-Based-Sampling-for-High-Dimensional-Nonlinear-Partial-Differential-Equations'
 bibtex: active_learning_JCP.bib
 citation: 'Wenhan Gao, Chunmei Wang, Active learning based sampling for high-dimensional nonlinear partial differential equations, Journal of Computational Physics.'
-authors: '**W.Gao**, C.Wang.'
+authors: '**Wenhan Gao**, Chunmei Wang.'
 header:
   teaser: active_learning_JCP.png
 ---

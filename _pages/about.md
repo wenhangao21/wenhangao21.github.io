@@ -12,7 +12,7 @@ redirect_from:
 
 Ph.D. in Applied Math from Stony Brook
 
-GenAI, AI for Science
+GenAI, LLM4Rec
 
 The best way to contact me is through email: wenhan(dot)gao(at symbol)stonybrook(dot)edu 📫  
 

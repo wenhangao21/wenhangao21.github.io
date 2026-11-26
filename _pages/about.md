@@ -10,7 +10,7 @@ redirect_from:
 
 # About me
 
-Ph.D. in Applied Math from Stony Brook
+Ph.D. in Applied Math from Stony Brook; Research Scientist at Meta Recommendation Systems
 
 GenAI, LLM4Rec
 
@@ -54,11 +54,16 @@ The best way to contact me is through email: wenhan(dot)gao(at symbol)stonybrook
 * February 2023: First author on a paper on [active learning-based sampling for high-dimensional PDEs](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=te4HWo0AAAAJ&citation_for_view=te4HWo0AAAAJ:u5HHmVD_uO8C) published in the Journal of Computational Physics.
 -->
 
-# First or Corresponding Author Publications
+# Selected Publications
 
 \* indicates equal contributors/co-first authors; ‡ indicates equal senior contributors/co-corresponding authors
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
+{% assign selected_ids = "2026-04-30-ICML_StP, 2025-05-01-ICML_RISE, 2025-01-22-ICLR25_CROP, 2021-12-26-error_sampling" | split: ", " %}
+{% for id in selected_ids %}
+  {% assign plink = "/publication/" | append: id %}
+  {% assign matches = site.publications | where: "permalink", plink %}
+  {% for post in matches %}
+    {% include archive-single.html %}
+  {% endfor %}
 {% endfor %}
 

@@ -51,11 +51,17 @@
 }
 
 .archive__item-row--publication {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
 
-  @media (min-width: 700px) {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  .archive__item-media {
+    flex: 0 0 auto;
+    width: 32%;
+    max-width: 200px;
+  }
+
+  .archive__item-text {
+    flex: 1;
+    min-width: 0;
   }
 
   .archive__item-media img {

@@ -51,8 +51,9 @@
             {% if post.collection == 'teaching' %}
               <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
             {% elsif post.collection == 'publications' %}
+              {% assign publication_year = post.date | default: "1900-01-01" | date: "%Y" %}
               <p>{{ post.authors | markdownify }}</p>
-              <p><i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
+              <p><i>{{ post.venue }}</i>, {{ post.venue_year | default: publication_year }}</p>
             {% elsif post.date %}
              <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
             {% endif %}
@@ -82,13 +83,13 @@
           | <a href="{{ post.codeurl }}" target="_blank" rel="noopener noreferrer">Code</a>
         {% endif %}
         {% if post.bibtex %}
-          | <a href="{{ base_path }}/files/{{ post.bibtex }}" target="_blank" rel="noopener noreferrer">BibTeX</a>
+          | <a href="{{ '/bibtex/' | relative_url }}?file={{ post.bibtex | url_encode }}" target="_blank" rel="noopener noreferrer">BibTeX</a>
         {% endif %}
         {% if post.poster %}
-          | <a href="{{ base_path }}/files/{{ post.poster }}" target="_blank" rel="noopener noreferrer">BibTeX</a>
+          | <a href="{{ base_path }}/files/{{ post.poster }}" target="_blank" rel="noopener noreferrer">Poster</a>
         {% endif %}
         {% if post.slides %}
-          | <a href="{{ base_path }}/files/{{ post.slides }}" target="_blank" rel="noopener noreferrer">BibTeX</a>
+          | <a href="{{ base_path }}/files/{{ post.slides }}" target="_blank" rel="noopener noreferrer">Slides</a>
         {% endif %}
         </p>
 

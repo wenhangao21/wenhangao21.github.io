@@ -58,7 +58,7 @@ The best way to contact me is through email: wenhan(dot)gao(at symbol)stonybrook
 
 \* indicates equal contributors/co-first authors; ‡ indicates equal senior contributors/co-corresponding authors
 
-{% assign selected_ids = "2026-04-30-ICML_StP, 2025-05-01-ICML_RISE, 2025-01-22-ICLR25_CROP, 2021-12-26-error_sampling" | split: ", " %}
+{% assign selected_ids = "2026-12-17-CRISP, 2026-04-30-ICML_StP, 2025-05-01-ICML_RISE, 2025-01-22-ICLR25_CROP, 2021-12-26-error_sampling" | split: ", " %}
 {% for id in selected_ids %}
   {% assign plink = "/publication/" | append: id %}
   {% assign matches = site.publications | where: "permalink", plink %}

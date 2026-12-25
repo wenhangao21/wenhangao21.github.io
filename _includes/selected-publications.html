@@ -1,0 +1,6 @@
+{% for permalink in site.data.selected_publications %}
+  {% assign post = site.publications | where: "permalink", permalink | first %}
+  {% if post %}
+    {% include archive-single.html %}
+  {% endif %}
+{% endfor %}

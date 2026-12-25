@@ -39,6 +39,31 @@
   }
 }
 
+.archive__item-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.archive__item-media img {
+  width: 620px;
+  height: auto;
+}
+
+.archive__item-row--publication {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+
+  @media (min-width: 700px) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+
+  .archive__item-media img {
+    display: block;
+    width: 100%;
+  }
+}
+
 .archive__item-title {
   margin-bottom: 0.25em;
   font-family: $sans-serif-narrow;

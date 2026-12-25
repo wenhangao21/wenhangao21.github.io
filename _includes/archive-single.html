@@ -15,25 +15,14 @@
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
 
-    <style>
-      .container {
-        display: flex; /* This creates a flex container */
-        align-items: center; /* This vertically centers the items in the container */
-      }
-      .image-block {
-        margin-right: 20px; /* This adds some space between the image and the text */
-      }
-      /* The text-block will automatically take up the remaining space */
-    </style>
+    <div class="archive__item-row{% if post.collection == 'publications' and post.header.teaser %} archive__item-row--publication{% endif %}">
+      {% if post.header.teaser %}
+        <div class="archive__item-media">
+          <img src="{{ base_path }}/images/{{ post.header.teaser }}" alt="" />
+        </div>
+      {% endif %}
 
-    <div class="container">
-      <div class="image-block">
-        <img src=
-            "{{base_path}}/images/{{post.header.teaser}}"
-          alt="" style="width: 620px; height: auto;" />
-      </div>
-
-      <div class="text-block">
+      <div class="archive__item-text">
 
         <h2 class="archive__item-title" itemprop="headline">
           {% if post.paperurl %}

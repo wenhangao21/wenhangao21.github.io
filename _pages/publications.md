@@ -10,10 +10,17 @@ author_profile: true
   You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
 {% endif %}
 
-{% include base_path %}
+## Selected Publications
 
+{% include selected-publications.html %}
+
+## Other Publications
+
+{% assign selected_publications = site.data.selected_publications %}
 {% for post in site.publications reversed %}
-  {% include archive-single.html %}
+  {% unless selected_publications contains post.permalink %}
+    {% include archive-single.html %}
+  {% endunless %}
 {% endfor %}
 
 

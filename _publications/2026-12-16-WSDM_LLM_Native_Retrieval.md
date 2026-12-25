@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/2026-12-16-WSDM_LLM_Native_Retrieval
 excerpt: 'Three challenges and solutions for deploying LLM-native generative retrieval in large-scale in-feed recommendations.'
 date: 2026-12-16
-venue: 'WSDM Industry Day (forthcoming)'
+venue: 'ACM International Conference on Web Search and Data Mining (WSDM) Industry Day'
 venue_year: 2027
 paperurl: 'https://arxiv.org/abs/2612.27628'
 bibtex: WSDM27_LLM_Native_Retrieval.bib

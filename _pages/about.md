@@ -14,7 +14,7 @@ Ph.D. in Applied Math from Stony Brook; Research Scientist at Meta Recommendatio
 
 GenAI, LLM4Rec
 
-The best way to contact me is through email: wenhan(dot)gao(at symbol)stonybrook(dot)edu 📫  
+The best way to contact me is through email: wenhanacademia(at symbol)gmail(dot)com 📫
 
 <!--
 - **Researcher**: 
